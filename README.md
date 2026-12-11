@@ -5,8 +5,7 @@ A lightweight `xxd` clone written in C23 for inspecting file bytes and generatin
 ## Project Structure
 * `src/` — Source files (`main.c`, `dump.c`)
 * `include/` — Header files (`hexxd.h`)
-* `obj/` — Intermediate object files (`*.o`)
-* `build/` — Compiled binary (`build/hexxd`)
+* `build/` — Compiled binary (`build/hexxd`) and object files (`build/obj/`)
 * `Makefile` — Build configuration using `clang`
 
 ## Build & Run

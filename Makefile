@@ -2,7 +2,7 @@ CC = clang
 CFLAGS = -std=c23 -Wall -Wextra -Werror -Wpedantic -Iinclude -g
 
 BUILD_DIR = build
-OBJ_DIR = obj
+OBJ_DIR = $(BUILD_DIR)/obj
 TARGET = $(BUILD_DIR)/hexxd
 
 SRCS = src/main.c src/dump.c
@@ -19,6 +19,6 @@ $(OBJ_DIR)/%.o: src/%.c
 	$(CC) $(CFLAGS) -c $< -o $@
 
 clean:
-	rm -rf $(BUILD_DIR) $(OBJ_DIR)
+	rm -rf $(BUILD_DIR)
 
 .PHONY: all clean
